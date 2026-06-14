@@ -1,0 +1,6 @@
+{
+  "name": "Habit Tracker",
+  "description": "A beautifully styled, robust offline-first Habit Tracker with monthly calendar tracking and streaks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
